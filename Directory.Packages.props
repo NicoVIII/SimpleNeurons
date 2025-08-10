@@ -1,0 +1,14 @@
+<Project>
+  <PropertyGroup>
+    <!-- Enable central package management, https://learn.microsoft.com/en-us/nuget/consume-packages/Central-Package-Management -->
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageVersion Include="BenchmarkDotNet" Version="0.15.2" />
+    <PackageVersion Include="FSharp.Stats" Version="0.6.0" />
+    <PackageVersion Include="MathNet.Numerics.FSharp" Version="6.0.0-beta2" />
+    <PackageVersion Include="NicoVIII.RunHelpers" Version="1.0.0" />
+  </ItemGroup>
+</Project>

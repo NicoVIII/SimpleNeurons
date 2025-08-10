@@ -1,0 +1,23 @@
+{
+	"name": "F# (.NET)",
+	"image": "mcr.microsoft.com/devcontainers/dotnet:1-8.0-noble",
+	"features": {},
+	// Configure tool-specific properties.
+	"customizations": {
+		// Configure properties specific to VS Code.
+		"vscode": {
+			// Add the IDs of extensions you want installed when the container is created.
+			"extensions": [
+				"editorconfig.editorconfig",
+				"ms-dotnettools.csharp",
+				"Ionide.Ionide-fsharp",
+				"github.copilot",
+				"github.copilot-chat"
+			]
+		}
+	},
+	// Use 'forwardPorts' to make a list of ports inside the container available locally.
+	// "forwardPorts": [],
+	// Use 'postCreateCommand' to run commands after the container is created.
+	"postCreateCommand": "dotnet run restore"
+}
